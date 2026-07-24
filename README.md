@@ -4,6 +4,21 @@
 so a 550-file memory stays fully recallable and whispers the right 3 memories at the
 right moment.**
 
+## Editions
+
+This public repository is the **Lite edition**: complete, functional, MIT-licensed — and
+frozen (bug fixes only). New capabilities land in the privately maintained **Pro edition**:
+the full two-layer index template kit (router / category indexes / decision-criteria ledger),
+a one-command nightly automation installer (launchd), a migration script that splits an
+overgrown flat MEMORY.md into the two-layer layout idempotently, and recall metrics guidance.
+
+Pro access is included for OZ AI school members while enrolled. Standalone licensing:
+announcement to follow (watch this repo / the author's Zenn).
+
+（日本語: この公開版はLite版＝完全動作・MIT・機能凍結。索引テンプレ一式・夜間自動化
+インストーラ・二層化移行スクリプトを含むPro版は、オズAIスクール受講生は在籍期間中利用可。
+単体販売は準備中。）
+
 ## The problem
 
 Claude Code's file-based memory grows one fact per file. The index (`MEMORY.md`) is loaded
